@@ -1,0 +1,2 @@
+sau khi chạy xong train-model-fine-tuning.ipynb thì sẽ tạo ra thư mục finetune_deepseek_ocr
+Đó là model finetuning để chạy OCR data
